@@ -103,7 +103,7 @@ O pior score encontrado foi **-0.261459** (índice `2523`). Os casos mais extrem
 
 <div align="center">
 
-![Dispersão dos novos dados](imagens/dispersao_novos_dados.png)
+<img src="Detec%C3%A7%C3%A3o%20de%20Anomalias%20bancaria/output6.png" alt="Dispersão dos novos dados" width="85%">
 
 *Pontos cinza: histórico. Azul: anomalias. Verde: suspeitos. O X vermelho marca o índice 2501.*
 
