@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner do projeto](banner.png)
+![Banner do projeto](banner.jpg)
 
 </div>
 
