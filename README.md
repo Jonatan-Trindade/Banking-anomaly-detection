@@ -1,5 +1,12 @@
 <div align="center">
 
+![Banner do projeto](banner.png)
+
+</div>
+
+
+<div align="center">
+
 # Detecção de Anomalias em Transações Financeiras
 
 **Isolation Forest · Python · scikit-learn**
